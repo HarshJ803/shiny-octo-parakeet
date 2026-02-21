@@ -1,0 +1,10 @@
+pandas
+pandas-ta
+scikit-learn
+xgboost
+transformers
+torch
+matplotlib
+seaborn
+protobuf
+sentencepiece
